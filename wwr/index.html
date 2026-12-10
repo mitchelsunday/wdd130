@@ -9,16 +9,13 @@
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
 
-<body>
+<body class="index">
 
-    <header class="site-header">
-        <a class="logo" href="index.html">
-            <img src="images/riverquest.png" alt="Whitewater Rafting logo" width="48" height="48">
-            <span>Whitewater Rafting</span>
-        </a>
-        <nav aria-label="Main navigation">
-            <ul class="nav-list">
-                <li><a href="index.html" class="active">Home</a></li>
+    <header>
+        <img src="images/riverquest.png" alt="Whitewater Rafting logo">
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About Us</a></li>
                 <li><a href="trips.html">Trips</a></li>
                 <li><a href="contact.html">Contact Us</a></li>
@@ -27,78 +24,69 @@
     </header>
 
     <main>
+        <!-- hero -->
         <section class="hero">
-            <img src="images/rafting.jpg" alt="A group of rafters paddling through white rapids" width="1100">
+            <img src="images/rafting.jpg" alt="A group of rafters paddling through white rapids">
+            <h1>Have an adventure</h1>
             <div class="hero-text">
-                <h1>Have an adventure</h1>
                 <p>Guided river trips for first-timers, families, and thrill seekers.</p>
                 <a class="btn" href="trips.html">Find your trip</a>
             </div>
         </section>
-        <section class="offerings" aria-labelledby="offerings-title">
-            <h2 id="offerings-title" class="section-title">Three ways to meet the river</h2>
 
+        <!-- three cards -->
+        <section>
+            <h2>Three ways to meet the river</h2>
             <div class="grid">
-                <article class="card card-feature">
-                    <img src="images/clear-mountain-rafting.jpg" alt="A clear mountain river winding through a forested valley" width="800" height="600" loading="lazy">
-                    <div class="card-body">
-                        <h3>Rivers</h3>
-                        <p>We run trips on rivers rated from gentle Class II floats to Class IV rapids. Every outing is led by a certified guide who knows the water and keeps your group safe from put-in to take-out.</p>
-                    </div>
+                <article class="card">
+                    <img src="images/clear-mountain-rafting.jpg" alt="A clear mountain river winding through a forested valley">
+                    <h3>Rivers</h3>
+                    <p>We run trips on rivers rated from gentle Class II floats to Class IV rapids. Every outing is led by a certified guide.</p>
                 </article>
 
                 <article class="card">
-                    <img src="images/tent-set-up.jpg" alt="Tents set up beside a river at sunset" width="800" height="600" loading="lazy">
-                    <div class="card-body">
-                        <h3>Camping</h3>
-                        <p>Make it a multi-day trip. We provide tents, meals, and a campfire spot on the riverbank.</p>
-                    </div>
+                    <img src="images/tent-set-up.jpg" alt="Tents set up beside a river at sunset">
+                    <h3>Camping</h3>
+                    <p>Make it a multi-day trip. We provide tents, meals, and a campfire spot on the riverbank.</p>
                 </article>
 
                 <article class="card">
-                    <img src="images/raft-crash.jpg" alt="A raft crashing through a large rapid" width="800" height="600" loading="lazy">
-                    <div class="card-body">
-                        <h3>Rapids</h3>
-                        <p>Want more splash? Choose a half-day run built around the biggest waves on the river.</p>
-                    </div>
+                    <img src="images/raft-crash.jpg" alt="A raft crashing through a large rapid">
+                    <h3>Rapids</h3>
+                    <p>Want more splash? Choose a half-day run built around the biggest waves on the river.</p>
                 </article>
-
-                <aside class="card card-safety">
-                    <div class="card-body">
-                        <h3>Safe, and still a thrill</h3>
-                        <p>Life jackets, helmets, paddles, and a safety briefing are included with every trip. No experience needed.</p>
-                    </div>
-                </aside>
             </div>
+
+            <aside class="safety">
+                <h3>Safe, and still a thrill</h3>
+                <p>Life jackets, helmets, paddles, and a safety briefing are included with every trip. No experience needed.</p>
+            </aside>
         </section>
 
-        <section class="cta" aria-labelledby="cta-title">
-            <div class="cta-inner">
-                <h2 id="cta-title">More than just the thrill</h2>
-                <p>See every trip we offer, from two-hour family floats to weekend expeditions, with dates, difficulty, and gear included. Spots fill quickly in summer, so pick your river today.</p>
-                <a class="btn btn-dark" href="trips.html">Explore our trips</a>
-            </div>
+        <!-- call to action -->
+        <section class="cta">
+            <h2>More than just the thrill</h2>
+            <p>See every trip we offer, from two-hour family floats to weekend expeditions. Spots fill quickly in summer, so pick your river today.</p>
+            <a class="btn btn-dark" href="trips.html">Explore our trips</a>
         </section>
 
-        <section class="newsletter" aria-labelledby="news-title">
-            <div class="newsletter-copy">
-                <h2 id="news-title">Get river reports and trip deals</h2>
+        <!-- newsletter -->
+        <section class="newsletter">
+            <div>
+                <h2>Get river reports and trip deals</h2>
                 <p>Join our newsletter for water-level updates, new trips, and early access to discounts.</p>
             </div>
 
             <form class="signup" action="#" method="post">
-                <div class="field">
-                    <label for="name">Name</label>
-                    <input type="text" id="name" name="name" autocomplete="name" required>
-                </div>
-                <div class="field">
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" autocomplete="email" required>
-                </div>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
                 <button type="submit" class="btn">Sign up</button>
             </form>
         </section>
-
     </main>
 
     <footer>
